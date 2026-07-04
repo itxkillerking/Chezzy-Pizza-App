@@ -1,0 +1,51 @@
+/* CartSummary component styles */
+
+.cart-summary {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-md);
+  border: 2px solid var(--color-border);
+}
+
+.cart-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+}
+
+.cart-summary-total {
+  border-top: 2px solid var(--color-border);
+  margin-top: var(--space-sm);
+  padding-top: var(--space-md);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.cart-summary-value {
+  font-weight: 700;
+}
+
+.cart-summary-total .cart-summary-value {
+  color: var(--color-primary);
+  font-size: 1.3rem;
+}
+
+.cart-summary-actions {
+  margin-top: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.cart-summary-actions a {
+  display: block;
+}
+
+.cart-summary-actions .btn {
+  width: 100%;
+}

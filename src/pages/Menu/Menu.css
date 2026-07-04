@@ -1,0 +1,33 @@
+/* Menu page styles */
+
+.menu-page {
+  padding: var(--space-2xl) 0 var(--space-3xl);
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+.menu-subtitle {
+  text-align: center;
+  color: var(--color-text-light);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-xl);
+}
+
+.menu-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+}
+
+.no-results {
+  text-align: center;
+  padding: var(--space-3xl) 0;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+}

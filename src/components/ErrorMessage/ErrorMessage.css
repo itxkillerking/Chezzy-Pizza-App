@@ -1,0 +1,22 @@
+/* ErrorMessage component styles */
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3xl) 0;
+  gap: var(--space-md);
+  text-align: center;
+}
+
+.error-icon {
+  font-size: 3rem;
+  color: var(--color-error);
+}
+
+.error-text {
+  color: var(--color-text-light);
+  font-size: 1rem;
+  max-width: 400px;
+}
